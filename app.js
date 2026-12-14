@@ -8,7 +8,7 @@ name: "Sara Ahmed",
 // Function to return student information
 function getStudentInfo(student) {
     return {
-        id: student.id,
+id: student.id + 1,
         name: student.name,
         course: student.course,
         semester: student.semester
